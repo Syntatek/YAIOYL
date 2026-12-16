@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your AI or Your Life?</title>
+<meta name="description" content="Take the free 3-minute AI risk check. Find out how exposed you or your business are to AI scams, data leaks and legal penalties.">
+<meta property="og:title" content="Your AI or Your Life? Free AI risk check">
+<meta property="og:description" content="How exposed are you to AI scams, deepfakes and data leaks? Take the 3-minute check by Syntatek Technologies.">
+<meta property="og:url" content="https://youraioryourlife.syntatek.com">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M32 3 7 12v18c0 16.5 10.7 27.5 25 31.5C46.3 57.5 57 46.5 57 30V12z' fill='%23e20048'/><rect x='28.5' y='15' width='7' height='24' rx='3.5' fill='%23fff'/><circle cx='32' cy='47' r='4.2' fill='%23fff'/></svg>">
+<style>:root{color-scheme:light}body{margin:0;background:#fff}</style>
+</head>
+<body>
+<!-- ============================================================
+     YOUR AI OR YOUR LIFE? — AI risk check by Syntatek
+     Paste this whole block into ONE Elementor "HTML" widget.
+     Everything is scoped inside #yaoyl so it won't clash with your theme.
+     ============================================================ -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: urgent warning, every claim true. IDEA: an engineer's pressure gauge.
+   PICTURE: black alarm panel; the questionnaire; a large gauge on results.
+   COLOUR/TYPE: Syntatek red #e20048, black, white; Archivo 800 + Inter.
+   LAYOUT: one column; on phones a sticky Back/Next bar. */
+#yaoyl{--bg:#fff;--ink:#111;--mute:#5b5b60;--line:#e6e6e9;--card:#f6f6f7;--red:#e20048;--redsoft:#fde6ee;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:left;width:100%;scroll-margin-top:90px;-webkit-font-smoothing:antialiased}
+#yaoyl *,#yaoyl *::before,#yaoyl *::after{box-sizing:border-box;min-width:0}
+#yaoyl h1,#yaoyl h2,#yaoyl h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0;padding:0;color:inherit;text-transform:none;letter-spacing:0;font-weight:800}
+#yaoyl p,#yaoyl ul,#yaoyl ol{margin:0}
+#yaoyl button{font:inherit;cursor:pointer;text-transform:none;letter-spacing:0;line-height:1.3;box-shadow:none;text-shadow:none;margin:0;-webkit-appearance:none;appearance:none}
+#yaoyl a{text-decoration:none;box-shadow:none}
+#yaoyl button:focus-visible,#yaoyl a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#yaoyl .y-wrap{max-width:820px;margin:0 auto;padding:0 clamp(14px,4vw,32px)}
+@media (prefers-reduced-motion:reduce){#yaoyl *,#yaoyl *::before,#yaoyl *::after{animation:none!important;transition:none!important}}
+
+#yaoyl .y-top{background:#0c0c0d;color:#fff;padding:14px 0;border-bottom:3px solid var(--red)}
+#yaoyl .y-top .y-wrap{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap}
+#yaoyl .y-brand{font-family:Archivo,sans-serif;font-weight:800;font-size:18px;display:flex;align-items:center;gap:10px;color:#fff}
+#yaoyl .y-brand i{width:12px;height:12px;background:var(--red);border-radius:50%;display:inline-block;animation:ypulse 1.6s infinite}
+@keyframes ypulse{0%{box-shadow:0 0 0 0 rgba(226,0,72,.7)}70%{box-shadow:0 0 0 9px rgba(226,0,72,0)}}
+#yaoyl .y-top small{color:#bdbdc4;font-size:13px}
+#yaoyl #y-app{padding:clamp(20px,4vw,44px) 0 48px}
+
+#yaoyl .y-alarm{background:#0c0c0d;color:#fff;border-radius:18px;padding:clamp(22px,4vw,40px);position:relative;overflow:hidden}
+#yaoyl .y-alarm::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(var(--red),transparent 70%);opacity:.55;pointer-events:none}
+#yaoyl .y-alarm h1{font-size:clamp(34px,7vw,56px);position:relative;color:#fff}
+#yaoyl .y-alarm h1 em{font-style:normal;color:var(--red)}
+#yaoyl .y-alarm p{color:#d4d4da;max-width:58ch;margin-top:14px;font-size:clamp(15px,2.2vw,17px);position:relative}
+#yaoyl .y-threats{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;position:relative}
+#yaoyl .y-threats span{border:1px solid #4a4a50;border-radius:99px;padding:5px 12px;font-size:13px;color:#e8e8ec}
+#yaoyl .y-pick{font-size:22px;margin:28px 0 12px}
+#yaoyl .y-paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+#yaoyl .y-path,#yaoyl .y-path:hover,#yaoyl .y-path:focus{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:20px;color:var(--ink);transition:border-color .15s,transform .15s;display:block;width:100%}
+#yaoyl .y-path:hover{border-color:var(--red);transform:translateY(-2px)}
+#yaoyl .y-path h3{font-size:21px;margin-bottom:6px}
+#yaoyl .y-path p{color:var(--mute);font-size:15px}
+#yaoyl .y-path span{display:inline-block;margin-top:12px;color:var(--red);font-weight:600}
+#yaoyl .y-note{font-size:13px;color:var(--mute);margin-top:18px}
+
+#yaoyl .y-meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mute);gap:6px 10px;flex-wrap:wrap}
+#yaoyl #y-tmr{font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);padding:2px 10px;border-radius:99px;font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:6px}
+#yaoyl #y-tmr:empty{display:none}
+#yaoyl #y-tmr.warn{background:var(--red);color:#fff;border-color:var(--red);animation:yblink 1s infinite}
+@keyframes yblink{50%{opacity:.6}}
+#yaoyl .y-prog{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:8px 0 22px}
+#yaoyl .y-prog b{display:block;height:100%;background:var(--red);transition:width .3s}
+#yaoyl .y-q h2{font-size:clamp(22px,3.6vw,32px);margin-bottom:8px}
+#yaoyl .y-help{color:var(--mute);max-width:62ch}
+#yaoyl .y-multi{display:inline-block;font-size:13px;font-weight:600;color:var(--red);margin-top:10px}
+#yaoyl .y-opts{display:grid;gap:10px;margin-top:16px}
+#yaoyl .y-opt,#yaoyl .y-opt:hover,#yaoyl .y-opt:focus{text-align:left;min-height:54px;padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);display:flex;gap:12px;align-items:flex-start;width:100%;font-size:16px;font-weight:500}
+#yaoyl .y-opt:hover{border-color:var(--mute)}
+#yaoyl .y-opt[aria-pressed=true]{border-color:var(--red);background:var(--redsoft)}
+#yaoyl .y-dot{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--mute);margin-top:1px}
+#yaoyl .y-sq .y-dot{border-radius:5px}
+#yaoyl .y-opt[aria-pressed=true] .y-dot{border-color:var(--red);background:radial-gradient(var(--red) 45%,transparent 50%)}
+#yaoyl .y-sq[aria-pressed=true] .y-dot{background:var(--red);box-shadow:inset 0 0 0 3px var(--redsoft)}
+#yaoyl .y-nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px}
+#yaoyl .y-btn,#yaoyl .y-btn:hover,#yaoyl .y-btn:focus{min-height:48px;padding:0 22px;border-radius:10px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-weight:600;font-size:16px;display:inline-flex;align-items:center;justify-content:center}
+#yaoyl .y-btn.pri,#yaoyl .y-btn.pri:hover,#yaoyl .y-btn.pri:focus{background:var(--red);border-color:var(--red);color:#fff}
+#yaoyl .y-btn:disabled{opacity:.4;cursor:default}
+#yaoyl .y-nudge{font-size:13px;color:var(--mute);text-align:right;margin-top:8px;min-height:20px}
+
+#yaoyl .y-res h1{font-size:clamp(28px,4.6vw,44px)}
+#yaoyl .y-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;margin:20px 0 6px}
+#yaoyl .y-gauge{width:100%;max-width:380px;justify-self:center}
+#yaoyl .y-gauge svg{width:100%;height:auto;display:block}
+#yaoyl .y-score{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(48px,9vw,64px);line-height:1}
+#yaoyl .y-lvl{display:inline-block;padding:4px 12px;border-radius:99px;color:#fff;font-weight:600;font-size:15px;margin:8px 0 10px}
+#yaoyl .y-join{background:var(--red);color:#fff;border-radius:16px;padding:clamp(20px,3.5vw,28px);margin-top:24px}
+#yaoyl .y-join h2{font-size:clamp(21px,3.4vw,28px);margin-bottom:8px;color:#fff}
+#yaoyl .y-join p{color:#ffe3ec;max-width:60ch;margin-bottom:12px}
+#yaoyl .y-join b{display:block;margin-bottom:4px}
+#yaoyl .y-join ul{padding-left:20px;margin-bottom:18px;color:#fff}
+#yaoyl .y-join a,#yaoyl .y-join a:hover{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;background:#0c0c0d;color:#fff;font-weight:600}
+#yaoyl .y-areas{display:grid;gap:12px}
+#yaoyl .y-row{display:flex;justify-content:space-between;font-size:15px;gap:8px}
+#yaoyl .y-row b{font-variant-numeric:tabular-nums;white-space:nowrap}
+#yaoyl .y-bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:5px}
+#yaoyl .y-bar i{display:block;height:100%;border-radius:9px}
+#yaoyl .y-sec{margin-top:32px}
+#yaoyl .y-sec h2{font-size:clamp(21px,3vw,24px);margin-bottom:12px}
+#yaoyl .y-acts{list-style:none;padding:0;display:grid;gap:10px}
+#yaoyl .y-acts li{background:var(--card);border-radius:12px;padding:14px 16px;margin:0}
+#yaoyl .y-acts strong{display:block;margin-bottom:2px}
+#yaoyl .y-acts small{color:var(--mute);font-size:14px}
+#yaoyl .y-cta{background:#0c0c0d;color:#fff;border-radius:16px;padding:clamp(20px,3.5vw,28px);margin-top:32px}
+#yaoyl .y-cta h2{font-size:clamp(21px,3vw,24px);margin-bottom:8px;color:#fff}
+#yaoyl .y-cta p{color:#c9c9cf;margin-bottom:16px}
+#yaoyl .y-btns{display:flex;gap:10px;flex-wrap:wrap}
+#yaoyl .y-cta .y-btn,#yaoyl .y-cta .y-btn:hover{color:#fff;border-color:#fff}
+#yaoyl .y-cta a.y-btn,#yaoyl .y-cta a.y-btn:hover{background:var(--red);border-color:var(--red)}
+#yaoyl .y-share{display:none;margin-top:16px;padding-top:16px;border-top:1px solid #2a2a2e}
+#yaoyl .y-share.on{display:block}
+#yaoyl .y-share img{display:block;width:100%;max-width:300px;border-radius:12px;margin-bottom:12px}
+#yaoyl .y-sbtns{display:flex;flex-wrap:wrap;gap:8px}
+#yaoyl .y-sbtns a,#yaoyl .y-sbtns button,#yaoyl .y-sbtns a:hover,#yaoyl .y-sbtns button:hover{min-height:42px;padding:0 14px;border-radius:99px;border:1px solid #4a4a50;background:#1c1c1f;color:#fff;font-weight:600;font-size:14px;display:inline-flex;align-items:center}
+#yaoyl .y-sbtns a:hover,#yaoyl .y-sbtns button:hover{border-color:var(--red)}
+#yaoyl .y-sbtns .dl,#yaoyl .y-sbtns .dl:hover{background:var(--red);border-color:var(--red)}
+#yaoyl .y-snote{font-size:13px;color:#a6a6ad;margin-top:10px}
+#yaoyl .y-fine{font-size:13px;color:var(--mute);margin-top:20px}
+
+@media (max-width:640px){
+#yaoyl .y-hero{grid-template-columns:1fr;text-align:center;gap:10px}
+#yaoyl .y-gauge{max-width:300px}
+#yaoyl .y-top small{display:none}
+#yaoyl .y-nav{position:sticky;bottom:0;z-index:5;background:var(--bg);margin:20px calc(-1*clamp(14px,4vw,32px)) 0;padding:12px clamp(14px,4vw,32px);border-top:1px solid var(--line)}
+#yaoyl .y-nav .y-btn{flex:1}
+#yaoyl .y-btns .y-btn{flex:1 1 100%}
+#yaoyl .y-opt{font-size:15px;padding:12px 14px}
+#yaoyl .y-share img{max-width:100%}
+}
+</style>
+
+<div id="yaoyl">
+<div class="y-top"><div class="y-wrap"><div class="y-brand"><i></i>Your AI or Your Life?</div><small>AI risk check by Syntatek</small></div></div>
+<div class="y-wrap"><div id="y-app" aria-live="polite"></div></div>
+</div>
+
+<script>
+{
+const R=document.getElementById("yaoyl"),app=document.getElementById("y-app");
+/* ---- Settings you can change ---- */
+const COMMUNITY_URL="https://chat.whatsapp.com/HwIhOGp61uPDzvFK4AEMhY"; /* WhatsApp Community invite link. If spam appears: Community info > Invite > Reset link, then paste the new link here */
+const PHONE="2349037761709";
+const SHARE_URL="https://youraioryourlife.syntatek.com";
+const SHARE_LABEL="youraioryourlife.syntatek.com";
+
+/* Browser-tab icon: red shield with a warning mark */
+try{const svg="<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M32 3 7 12v18c0 16.5 10.7 27.5 25 31.5C46.3 57.5 57 46.5 57 30V12z' fill='#e20048'/><path d='M32 3 7 12v18c0 16.5 10.7 27.5 25 31.5z' fill='#000' opacity='.15'/><rect x='28.5' y='15' width='7' height='24' rx='3.5' fill='#fff'/><circle cx='32' cy='47' r='4.2' fill='#fff'/></svg>";
+document.querySelectorAll('link[rel~="icon"]').forEach(l=>l.remove());const l=document.createElement("link");l.rel="icon";l.type="image/svg+xml";l.href="data:image/svg+xml,"+encodeURIComponent(svg);document.head.appendChild(l)}catch(e){}
+
+const O=(...a)=>a.map(([t,p,x])=>({t,p,x:!!x}));
+const SETS={
+biz:{name:"Business",areas:{exp:"AI exposure",data:"Data & privacy",over:"Human oversight",gov:"Governance & policy",vend:"Vendors & security",comp:"Legal compliance"},qs:[
+{a:"exp",m:1,q:"Where is AI already running inside your business, possibly without your approval?",h:"Staff often start using AI long before the owner finds out.",o:O(["We don't use AI at all",0,1],["Staff use ChatGPT or similar tools on their own",1],["Several teams rely on AI every day",2],["AI is built into our product, sales or customer service",3])},
+{a:"exp",m:1,q:"Is AI speaking to your customers in your name right now?",h:"Every bot reply is a promise, a price or an insult with your logo on it.",o:O(["No",0,1],["Yes, but a person checks before anything is sent",1],["Yes, it replies on its own",3])},
+{a:"data",m:1,q:"What have your staff already fed into AI tools?",h:"Once it's pasted into a third-party tool, you can't be sure where it ends up.",o:O(["Only public information",0,1],["Internal documents, contracts or pricing",1],["Customer names, phone numbers or emails",2],["BVN/NIN, bank, health or children's data",3])},
+{a:"data",q:"Are staff using free or personal AI accounts for company work?",h:"Free tiers may keep what's typed and use it to train models. Your customer list could be sitting on someone else's servers.",o:O(["No, only approved business accounts",0],["Sometimes",2],["Commonly",3],["We honestly don't know",3])},
+{a:"data",q:"If AI touches your customers' data, do they know?",h:"Using personal data without telling people can breach the NDPA 2023 and open you to regulator investigations, fines and lawsuits.",o:O(["AI never touches our customers' data",0],["Yes, we tell them clearly",0],["Our general privacy notice covers it loosely",1],["No, they don't know",3])},
+{a:"over",m:1,q:"Is AI making decisions that affect people?",h:"Approving customers, screening job applicants, setting prices, scoring tenants, students or staff. If AI treats someone unfairly, the legal liability lands on you, not the software company.",o:O(["No, AI makes no decisions about people",0,1],["AI suggests, a person decides",1],["AI decides automatically",3],["We're not sure",2])},
+{a:"over",q:"When AI gets it wrong, would you even notice?",h:"AI invents facts, prices and policies with total confidence.",o:O(["Yes, we check regularly with a written process",0],["Sometimes we catch it",2],["We never check",3])},
+{a:"gov",q:"If a staff member pasted customer data into AI today, would they be breaking any rule?",h:"Without a written AI policy, the honest answer is no. You can't discipline what you never banned.",o:O(["Yes, we have a written policy and staff are trained",0],["Only informal rules",2],["No rules at all",3])},
+{a:"gov",q:"When AI causes a problem, who answers for it?",h:"Customers and regulators will ask who was responsible. \"Nobody\" is the worst possible answer.",o:O(["A named person owns AI decisions",0],["It's shared loosely",2],["Nobody",3])},
+{a:"gov",q:"Could you name every AI tool your business uses right now?",h:"You can't protect what you can't see.",o:O(["Yes, we keep a complete list",0],["Some of them",1],["No",3])},
+{a:"vend",q:"Do you know where your AI vendors keep your data, and whether they train on it?",h:"Some AI apps' terms let them keep and reuse what you upload.",o:O(["Yes, we've read the terms",0],["For some tools",2],["No",3])},
+{a:"vend",q:"If your AI leaked data or insulted a customer tomorrow, what's your plan?",h:"The first 48 hours decide whether it's a quiet fix or a public scandal.",o:O(["We have a plan and have practised it",0],["We'd figure it out",2],["We have no plan",3])},
+{a:"comp",q:"Have you done a Data Protection Impact Assessment (DPIA) for your AI use?",h:"Breaking the NDPA 2023 can cost you up to 2% of your annual gross revenue.",o:O(["Yes",0],["In progress",1],["No",3],["Never heard of it",3])},
+{a:"comp",q:"Do you sell to customers in the EU, UK or US?",h:"Their AI and privacy laws can reach you even from Nigeria.",o:O(["No",0],["Yes, and we've checked the rules",1],["Yes, but we haven't checked",3])}
+]},
+me:{name:"Personal",areas:{share:"What you share",trust:"Trusting AI answers",priv:"Privacy settings",scam:"Scams & deepfakes"},qs:[
+{a:"share",m:1,q:"What have you already told AI chatbots?",h:"Chats can be stored, reviewed by people or exposed in a breach.",o:O(["Only general questions",0,1],["Work documents",2],["Personal or family details",2],["ID numbers, bank details, passwords or medical records",3])},
+{a:"share",q:"How many apps can read your email, files or contacts?",h:"One careless \"Allow\" can hand a stranger your inbox.",o:O(["None",0],["One or two I trust",1],["Many, and I rarely check",3])},
+{a:"trust",m:1,q:"Have you trusted AI with your money, health or legal matters?",h:"AI can sound like a doctor or a lawyer and still be dangerously wrong.",o:O(["No",0,1],["Yes, I ask but make my own decision",1],["Yes, and I confirm with a professional",1],["Yes, and I mostly follow what it says",3])},
+{a:"trust",q:"When AI gives you a fact, do you check it, or just believe it?",h:"AI makes things up confidently, and people make costly decisions on them.",o:O(["I always check anything important",0],["Sometimes",2],["I rarely check",3])},
+{a:"priv",q:"Have you stopped your AI apps from training on your chats?",h:"Many apps use your conversations to improve their models unless you switch it off.",o:O(["Yes",0],["I didn't know that was possible",2],["No",3])},
+{a:"priv",q:"Are children in your care talking to AI when you're not watching?",h:"Your kids, younger siblings, nieces, nephews or any child you look after. Many AI apps aren't built for under-18s, and kids share more than they should.",o:O(["No children in my care, or they don't use AI",0],["Yes, with supervision",1],["Yes, unsupervised",3],["I honestly don't know",3])},
+{a:"scam",q:"If your mother's voice called crying for money, could you tell it was fake?",h:"Scammers can clone a voice from a few seconds of audio from your WhatsApp status or videos.",o:O(["Yes, we use a family code word or always call back",0],["Probably",2],["I'm not sure",3])},
+{a:"scam",m:1,q:"Have AI-polished scam messages already reached you?",h:"Perfect grammar no longer means a message is genuine.",o:O(["Not that I know of",0,1],["Yes, and I ignored them",1],["I'm not sure I'd recognise one",2],["Yes, and I almost responded",3])}
+]}};
+
+const FIX={
+exp:["Map everywhere AI touches customers","List every place AI produces something a customer sees, and put a human check on the riskiest one this week."],
+data:["Stop sensitive data leaking into AI","Ban pasting customer IDs, bank or health data into AI tools, move staff to business accounts with training switched off, and add an AI line to your privacy notice."],
+over:["Put a human back in control","No loan, hire, price or eligibility decision should be made by AI alone. Spot-check a sample of AI outputs every week."],
+gov:["Write a one-page AI policy and name an owner","List the tools staff may use, the data they must never enter, and who approves new AI tools. Keep an AI inventory in a simple sheet."],
+vend:["Check your AI vendors and prepare for the worst","Read each vendor's data and training terms, and write down who acts and who you inform if AI leaks data or harms a customer."],
+comp:["Close your compliance gaps before a regulator finds them","Run a DPIA for any AI that handles personal data (NDPA 2023), and check EU, UK or US rules if you sell abroad. NIST AI RMF and ISO/IEC 42001 give you a structure."],
+share:["Stop oversharing with chatbots","Never enter ID numbers, bank details, passwords or medical records. Remove names before pasting documents."],
+trust:["Verify before you act","Treat AI as a first draft. Confirm money, health and legal answers with a qualified person or an official source."],
+priv:["Lock down your settings","Switch off chat training, remove apps connected to your Google or Microsoft account that you don't use, and supervise children's AI use."],
+scam:["Scam-proof your family today","Agree a family code word, always call back on a known number, and never share OTPs, however real the voice sounds."]};
+
+
+const LV=[[25,"Low","#1f8a5b","You're safer than most, for now. Every new AI tool you add opens another door."],[50,"Moderate","#d98a00","Cracks are showing. Gaps like these are exactly how leaks and scams begin."],[75,"High","#e0541a","You are exposed. One wrong prompt, one cloned voice or one leaked file could cost you money, customers or your reputation."],[101,"Critical","#e20048","Your AI is running your risk, not you. Without changes, a serious incident is a question of when, not if."]];
+const col=p=>LV.find(l=>p<l[0])[2];
+
+let st={set:null,i:0,ans:{}};
+try{const s=JSON.parse(localStorage.getItem("airc")||"null");if(s&&SETS[s.set]){for(const k in s.ans)if(!Array.isArray(s.ans[k]))s.ans[k]=[s.ans[k]];st=s}}catch(e){}
+const save=()=>{try{localStorage.setItem("airc",JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const enc=encodeURIComponent;
+const toTop=()=>{const r=R.getBoundingClientRect();if(r.top<0)R.scrollIntoView({behavior:"smooth",block:"start"})};
+const LIM={biz:180,me:120};
+const fmt=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+function tick(){const el=document.getElementById("y-tmr");if(!el)return;if(!st.t0){el.textContent="";return}const left=LIM[st.set]-Math.floor((Date.now()-st.t0)/1000);el.textContent=left>0?"Time left "+fmt(left):"Almost there, keep going";el.className=left<=30?"warn":""}
+setInterval(tick,1000);
+const reset=()=>{st={set:null,i:0,ans:{}};save();start();toTop()};
+
+function start(){
+app.innerHTML=`<section class="y-alarm"><h1>Your AI or <em>your life?</em></h1>
+<p>Every prompt you type, every bot you switch on and every "Allow" you tap opens a door. Scammers, data leaks and regulators are already coming through those doors. Find out in 3 minutes how exposed you are, before someone else finds out for you.</p>
+<div class="y-threats"><span>Cloned voice scams</span><span>Leaked customer data</span><span>NDPA fines</span><span>AI that lies confidently</span></div></section>
+<h2 class="y-pick">Who's at risk?</h2>
+<div class="y-paths">
+<button class="y-path" data-s="biz"><h3>My business</h3><p>Your staff, your customers' data and your reputation. 14 questions, 3 minutes on the clock.</p><span>Check my business →</span></button>
+<button class="y-path" data-s="me"><h3>Me and my family</h3><p>Your money, your identity and the people who trust your voice. 8 questions, 2 minutes on the clock.</p><span>Check myself →</span></button></div>
+<p class="y-note">Your answers stay in your browser. Nothing is sent anywhere.</p>`;
+app.querySelectorAll(".y-path").forEach(b=>b.onclick=()=>{st={set:b.dataset.s,i:0,ans:{},t0:Date.now()};save();ask();toTop()});
+}
+
+function ask(){
+const S=SETS[st.set],n=S.qs.length,Q=S.qs[st.i],cur=st.ans[st.i]||[];
+app.innerHTML=`<div class="y-meta"><span>${S.name} check · ${S.areas[Q.a]}</span><span>Question ${st.i+1} of ${n}<b id="y-tmr"></b></span></div>
+<div class="y-prog"><b style="width:${(st.i/n)*100}%"></b></div>
+<div class="y-q"><h2>${esc(Q.q)}</h2><p class="y-help">${esc(Q.h)}</p>${Q.m?'<span class="y-multi">Select all that apply</span>':""}
+<div class="y-opts" role="group">${Q.o.map((o,k)=>`<button class="y-opt${Q.m?" y-sq":""}" data-k="${k}" aria-pressed="${cur.includes(k)}"><span class="y-dot"></span><span>${esc(o.t)}</span></button>`).join("")}</div></div>
+<div class="y-nav"><button class="y-btn" id="y-back">${st.i?"Back":"Change check"}</button><button class="y-btn pri" id="y-next" ${cur.length?"":"disabled"}>${st.i===n-1?"See my results":"Next"}</button></div>
+<p class="y-nudge" id="y-nudge">${cur.length?"":"Choose an answer to continue"}</p>`;
+const nx=document.getElementById("y-next"),nudge=document.getElementById("y-nudge");
+const upd=()=>{const s=st.ans[st.i]||[];app.querySelectorAll(".y-opt").forEach(b=>b.setAttribute("aria-pressed",s.includes(+b.dataset.k)));nx.disabled=!s.length;nudge.textContent=s.length?"":"Choose an answer to continue"};
+app.querySelectorAll(".y-opt").forEach(b=>b.onclick=()=>{
+const k=+b.dataset.k;let s=(st.ans[st.i]||[]).slice();
+if(!Q.m)s=[k];
+else if(s.includes(k))s=s.filter(x=>x!==k);
+else if(Q.o[k].x)s=[k];
+else s=s.filter(x=>!Q.o[x].x).concat(k);
+st.ans[st.i]=s;save();upd()});
+document.getElementById("y-back").onclick=()=>{if(st.i){st.i--;save();ask();toTop()}else reset()};
+nx.onclick=next;
+tick();
+}
+function next(){const n=SETS[st.set].qs.length;if(!(st.ans[st.i]||[]).length)return;if(st.i<n-1){st.i++;save();ask()}else{st.i=n;st.t1=Date.now();save();result()}toTop()}
+
+function calc(){
+const S=SETS[st.set],a={};
+S.qs.forEach((Q,i)=>{const x=a[Q.a]||(a[Q.a]={p:0,m:0});x.m+=Math.max(...Q.o.map(o=>o.p));const sel=st.ans[i]||[];x.p+=sel.length?Math.max(...sel.map(k=>Q.o[k]?.p||0)):0});
+let P=0,M=0;for(const k in a){P+=a[k].p;M+=a[k].m;a[k].pc=Math.round(a[k].p/a[k].m*100)}
+const total=Math.round(P/M*100);return{a,total,lv:LV.find(l=>total<l[0])};
+}
+
+const SEGS=[[0,25,"#1f8a5b"],[25,50,"#d98a00"],[50,75,"#e0541a"],[75,100,"#e20048"]];
+function gauge(v){
+const ang=Math.PI*(1-v/100),cx=150,cy=150,r=118,nx=cx+(r-14)*Math.cos(ang),ny=cy-(r-14)*Math.sin(ang);
+const seg=SEGS.map(([a,b,c])=>{const a1=Math.PI*(1-a/100),a2=Math.PI*(1-b/100);return`<path d="M${cx+r*Math.cos(a1)} ${cy-r*Math.sin(a1)} A${r} ${r} 0 0 1 ${cx+r*Math.cos(a2)} ${cy-r*Math.sin(a2)}" stroke="${c}" stroke-width="26" fill="none"/>`}).join("");
+return`<svg viewBox="0 0 300 175" role="img" aria-label="Risk gauge at ${v} out of 100">${seg}
+<line x1="${cx}" y1="${cy}" x2="${nx}" y2="${ny}" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="11" fill="currentColor"/>
+<text x="20" y="172" font-size="13" fill="currentColor" opacity=".6">Low</text><text x="280" y="172" font-size="13" text-anchor="end" fill="currentColor" opacity=".6">Critical</text></svg>`;
+}
+
+/* Score card image for sharing (1080 x 1080) */
+async function card(total,lv,stmt){
+try{await Promise.all([document.fonts.load("800 60px Archivo"),document.fonts.load("600 30px Inter"),document.fonts.load("500 30px Inter")])}catch(e){}
+const W=1080,c=document.createElement("canvas");c.width=c.height=W;const x=c.getContext("2d");
+x.fillStyle="#0c0c0d";x.fillRect(0,0,W,W);
+const g=x.createRadialGradient(960,90,0,960,90,460);g.addColorStop(0,"rgba(226,0,72,.6)");g.addColorStop(1,"rgba(226,0,72,0)");x.fillStyle=g;x.fillRect(0,0,W,W);
+x.textBaseline="middle";x.fillStyle="#e20048";x.beginPath();x.arc(86,100,14,0,7);x.fill();
+x.fillStyle="#fff";x.font="800 46px Archivo, Arial, sans-serif";x.fillText("Your AI or Your Life?",118,102);
+x.fillStyle="#a6a6ad";x.font="500 28px Inter, Arial, sans-serif";x.fillText("AI risk check",118,148);
+const cx=540,cy=560,r=280;x.lineWidth=56;
+SEGS.forEach(([a,b,cl])=>{x.strokeStyle=cl;x.beginPath();x.arc(cx,cy,r,Math.PI*(1+a/100),Math.PI*(1+b/100));x.stroke()});
+const an=Math.PI*(1+total/100);x.strokeStyle="#fff";x.lineWidth=14;x.lineCap="round";x.beginPath();x.moveTo(cx,cy);x.lineTo(cx+(r-40)*Math.cos(an),cy+(r-40)*Math.sin(an));x.stroke();
+x.fillStyle="#fff";x.beginPath();x.arc(cx,cy,24,0,7);x.fill();
+x.textAlign="center";x.font="800 150px Archivo, Arial, sans-serif";x.fillText(total+"%",cx,676);
+x.fillStyle=lv[2];x.font="600 44px Inter, Arial, sans-serif";x.fillText(lv[1]+" risk",cx,778);
+x.fillStyle="#fff";x.font="500 36px Inter, Arial, sans-serif";
+const words=stmt.split(" ");let line="",y=850;const lines=[];
+for(const w of words){const t=line?line+" "+w:w;if(x.measureText(t).width>900&&line){lines.push(line);line=w}else line=t}lines.push(line);
+lines.slice(0,2).forEach((l,i)=>x.fillText(l,cx,y+i*48));
+x.fillStyle="#e20048";x.fillRect(0,968,W,112);
+x.fillStyle="#fff";x.font="600 36px Inter, Arial, sans-serif";x.fillText("Check yours: "+SHARE_LABEL,cx,1024);
+return new Promise(res=>c.toBlob(res,"image/png"));
+}
+
+function result(){
+const S=SETS[st.set],{a,total,lv}=calc();
+const order=Object.keys(a).sort((x,y)=>a[y].pc-a[x].pc);
+const top=order.filter(k=>a[k].pc>=34).slice(0,3);
+const acts=(top.length?top:order.slice(0,1)).map(k=>FIX[k]);
+const stmt=st.set==="biz"?`My business is ${total}% at risk from AI scams, data leaks and legal penalties.`:`I am ${total}% at risk from AI scams, deepfakes and data leaks.`;
+const shareText=stmt+" Click this link to check yours: "+SHARE_URL;
+const summary=`My "Your AI or Your Life" risk check (${S.name}): ${total}/100, ${lv[1]} risk. Weakest areas: ${order.slice(0,3).map(k=>S.areas[k]+" "+a[k].pc+"%").join(", ")}.`;
+const wa="https://wa.me/"+PHONE+"?text="+enc(summary+" I'd like help reducing it.");
+app.innerHTML=`<div class="y-res"><p class="y-meta"><span>${S.name} check · results</span>${st.t0&&st.t1?`<span>Completed in ${fmt(Math.round((st.t1-st.t0)/1000))}</span>`:""}</p>
+<h1 style="margin-top:6px">Your AI risk level: ${lv[1]}</h1>
+<div class="y-hero"><div class="y-gauge">${gauge(total)}</div>
+<div><div class="y-score">${total}%</div>
+<span class="y-lvl" style="background:${lv[2]}">${lv[1]} risk</span><p style="color:var(--mute)">${lv[3]}</p></div></div>
+
+<section class="y-join"><h2>Don't face this alone. Join the Your AI or Your Life community.</h2>
+<p>New AI tools, scams and risks appear every day. Community members stay a step ahead of them.</p>
+<b>What you get:</b>
+<ul><li>Weekly vetted AI products that are worth your time</li><li>Plain guidance on how to use each one securely</li><li>Early warnings on new AI scams and data risks</li><li>A podcast where AI product owners, AI experts and AI governance specialists break down real AI products, failures and use cases</li></ul>
+<a href="${COMMUNITY_URL}" target="_blank" rel="noopener">Join the community →</a></section>
+
+<div class="y-sec"><h2>Where you're most exposed</h2><div class="y-areas">${order.map(k=>`<div><div class="y-row"><span>${S.areas[k]}</span><b>${a[k].pc}%</b></div><div class="y-bar"><i style="width:${Math.max(a[k].pc,2)}%;background:${col(a[k].pc)}"></i></div></div>`).join("")}</div></div>
+<div class="y-sec"><h2>Fix these first</h2><ol class="y-acts">${acts.map(([t,d])=>`<li><strong>${t}</strong><small>${d}</small></li>`).join("")}</ol></div>
+<div class="y-cta"><h2>${st.set==="biz"?"Want these gaps closed properly?":"Is your business exposed too?"}</h2>
+<p>${st.set==="biz"?"Syntatek runs full AI governance reviews: AI inventory, DPIA, a one-page AI policy and staff training.":"Take the business check, or talk to Syntatek about protecting your team."}</p>
+<div class="y-btns"><a class="y-btn" href="${wa}" target="_blank" rel="noopener">Talk to Syntatek on WhatsApp</a><button class="y-btn" id="y-share">Share my result</button><button class="y-btn" id="y-again">Retake</button></div>
+<div class="y-share" id="y-shr"></div>
+<p style="margin-top:14px;font-size:13px;color:#a6a6ad">WhatsApp: 0903 776 1709</p></div>
+<p class="y-fine">This is a self-assessment for awareness, not legal advice or a formal audit. Where you select several answers, the riskiest one counts. Scores reflect your answers only.</p></div>`;
+document.getElementById("y-again").onclick=reset;
+const sb=document.getElementById("y-share"),shr=document.getElementById("y-shr");
+let blob=null;
+function panel(){
+const u=blob?URL.createObjectURL(blob):"",t=enc(shareText);
+shr.innerHTML=`${u?`<img src="${u}" alt="Score card showing ${total}% ${lv[1]} AI risk">`:""}
+<div class="y-sbtns">${u?`<a class="dl" href="${u}" download="my-ai-risk-score.png">Download image</a>`:""}<a href="https://wa.me/?text=${t}" target="_blank" rel="noopener">WhatsApp</a><a href="https://twitter.com/intent/tweet?text=${t}" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=${enc(SHARE_URL)}&quote=${t}" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=${enc(SHARE_URL)}" target="_blank" rel="noopener">LinkedIn</a><button id="y-cpy">Copy text</button></div>
+<p class="y-snote">Save the image, then post it with the text so your friends can check theirs.</p>`;
+shr.classList.add("on");
+document.getElementById("y-cpy").onclick=e=>{const b=e.currentTarget;navigator.clipboard.writeText(shareText).then(()=>b.textContent="Copied",()=>b.textContent="Copy failed")};
+}
+sb.onclick=async()=>{
+sb.disabled=true;sb.textContent="Preparing your image…";
+try{if(!blob)blob=await card(total,lv,stmt)}catch(e){blob=null}
+sb.disabled=false;sb.textContent="Share my result";
+const file=blob&&new File([blob],"my-ai-risk-score.png",{type:"image/png"});
+if(file&&navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],text:shareText});return}catch(e){if(e.name==="AbortError")return}}
+panel();
+};
+}
+
+if(!st.set)start();else if(st.i>=SETS[st.set].qs.length)result();else ask();
+}
+</script>
+
+</body>
+</html>
